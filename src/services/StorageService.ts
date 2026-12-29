@@ -24,6 +24,7 @@ export class StorageService {
       .from(this.bucket)
       .upload(fileName, buffer, {
         contentType: mimetype,
+        cacheControl: '31536000',
         upsert: false
       });
 

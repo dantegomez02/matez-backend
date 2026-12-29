@@ -15,6 +15,7 @@ export class ProductController {
       const category = req.query.cat as string | undefined;
       const products = await productService.getCatalogProducts(category);
 
+      res.setHeader('Cache-Control', 'public, max-age=60, stale-while-revalidate=300');
       res.json({
         success: true,
         count: products.length,
@@ -30,6 +31,7 @@ export class ProductController {
       const id = parseInt(req.params.id, 10);
       const product = await productService.getProductById(id);
 
+      res.setHeader('Cache-Control', 'public, max-age=60, stale-while-revalidate=300');
       res.json({
         success: true,
         data: product

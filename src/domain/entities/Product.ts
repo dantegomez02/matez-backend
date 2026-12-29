@@ -1,6 +1,6 @@
-export type ProductCategory = 'Mates' | 'Termos' | 'Bombillas' | 'Materas' | 'Vasos' | (string & {});
+export type ProductCategory = 'Mates' | 'Combos' | 'Termos' | 'Bombillas' | 'Materas' | 'Vasos' | (string & {});
 
-export const DEFAULT_CATEGORIES = ['Mates', 'Termos', 'Bombillas', 'Materas', 'Vasos'];
+export const DEFAULT_CATEGORIES = ['Mates', 'Combos', 'Termos', 'Bombillas', 'Materas', 'Vasos'];
 
 export interface Product {
   id: number;
